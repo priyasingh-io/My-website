@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viruss · Priya Singh</title>
+  <meta name="description" content="A personal website for Priya Singh, known as Viruss — elegant, graceful, and unforgettable." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="curtain-active">
+
+  <!-- ============ CINEMATIC CURTAIN INTRO ============ -->
+  <div class="curtain" id="curtain">
+    <div class="curtain__panel curtain__panel--top">
+      <img src="photos/hero.jpeg" alt="Priya" class="curtain__img curtain__img--top" />
+    </div>
+    <div class="curtain__panel curtain__panel--bottom">
+      <img src="photos/hero.jpeg" alt="Priya" class="curtain__img curtain__img--bottom" />
+    </div>
+    <div class="curtain__vignette"></div>
+    <div class="curtain__content" id="curtain-content">
+      <div class="curtain__eyebrow">she is something special</div>
+      <div class="curtain__name-wrap">
+        <span class="curtain__name-first">Priya</span>
+        <span class="curtain__name-last">Singh</span>
+      </div>
+      <div class="curtain__nick">@viruss</div>
+      <div class="curtain__scroll-hint" id="curtain-hint">
+        <div class="curtain__scroll-line"></div>
+        <span>scroll to enter</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MAIN WEBSITE (behind curtain) ============ -->
+  <div class="site" id="site">
+    <canvas id="particle-canvas"></canvas>
+    <div class="orbs-container">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+      <div class="nav__logo">&#10055; viruss</div>
+      <div class="nav__links">
+        <a href="#about" class="nav__link">About</a>
+        <a href="#gallery" class="nav__link">Gallery</a>
+        <a href="#message" class="nav__link">For You</a>
+      </div>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="nav__mobile-menu" id="mobile-menu">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#gallery" class="mobile-link">Gallery</a>
+      <a href="#message" class="mobile-link">For You</a>
+    </div>
+
+    <!-- Hero Section (hero2.jpeg background) -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" id="hero-bg"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__bg-text">PRIYA</div>
+      <div class="hero__content">
+        <div class="hero__tagline">&#8212; a soul like no other &#8212;</div>
+        <h1 class="hero__name">
+          <span class="hero__first">Priya</span>
+          <span class="hero__last">Singh</span>
+        </h1>
+        <div class="hero__nickname"><span class="hero__at">@</span>viruss</div>
+        <p class="hero__quote">
+          &ldquo;They say some girls are made of moonlight and magic &mdash;<br/>
+          and honestly, that&rsquo;s just you.&rdquo;
+        </p>
+        <a href="#about" class="hero__cta" id="explore-btn">
+          <span>Explore</span>
+          <div class="hero__cta-ring"></div>
+        </a>
+      </div>
+      <div class="float-card float-card--1"><div class="float-card__inner">&#10022; perfect</div></div>
+      <div class="float-card float-card--2"><div class="float-card__inner">moonlight &#9675;</div></div>
+      <div class="float-card float-card--3"><div class="float-card__inner">&#10047; grace</div></div>
+      <div class="hero__scroll-hint">
+        <div class="scroll-line"></div>
+        <span>scroll</span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="about__container">
+        <div class="about__label reveal-left">About her</div>
+        <div class="about__content">
+          <div class="about__photo-wrap reveal-left">
+            <div class="about__photo-frame">
+              <img src="photos/photo1.jpeg" alt="Priya" class="about__photo" onerror="this.style.display='none'" />
+              <div class="about__photo-placeholder">
+                <span>&#10022;</span>
+                <p>Add photo1.jpeg to photos/</p>
+              </div>
+            </div>
+            <div class="about__photo-glow"></div>
+          </div>
+          <div class="about__text-wrap reveal-right">
+            <h2 class="about__heading">She is<br/><em>everything.</em></h2>
+            <p class="about__bio">
+              They say some girls are made of moonlight and magic &mdash;
+              and honestly, that&rsquo;s just you. Slim, graceful, and carrying
+              a warmth that makes every room brighter.
+            </p>
+            <p class="about__bio">
+              You move through the world with a quiet kind of beauty &mdash;
+              the sort that doesn&rsquo;t demand attention, yet somehow has everyone
+              turning their heads. Effortless. Radiant. Perfectly, completely <em>you</em>.
+            </p>
+            <div class="about__tags">
+              <span class="tag">&#10022; Cute</span>
+              <span class="tag">&#9675; Graceful</span>
+              <span class="tag">&#10047; Magical</span>
+              <span class="tag">&#10081; Perfect</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+      <div class="gallery__header">
+        <div class="gallery__label reveal-up">Moments</div>
+        <h2 class="gallery__heading reveal-up">Her World</h2>
+      </div>
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--large reveal-up" style="--delay: 0s">
+          <div class="gallery__photo-wrap">
+            <img src="photos/hero2.jpeg" alt="Priya" class="gallery__img" onerror="this.style.display='none'" />
+            <div class="gallery__placeholder"><span>&#10022;</span><p>hero2.jpeg</p></div>
+            <div class="gallery__overlay"><span class="gallery__overlay-text">&#10022;</span></div>
+          </div>
+        </div>
+        <div class="gallery__item reveal-up" style="--delay: 0.15s">
+          <div class="gallery__photo-wrap">
+            <img src="photos/photo2.jpeg" alt="Priya" class="gallery__img" onerror="this.style.display='none'" />
+            <div class="gallery__placeholder"><span>&#9675;</span><p>photo2.jpeg</p></div>
+            <div class="gallery__overlay"><span class="gallery__overlay-text">&#9675;</span></div>
+          </div>
+        </div>
+        <div class="gallery__item reveal-up" style="--delay: 0.3s">
+          <div class="gallery__photo-wrap">
+            <img src="photos/photo1.jpeg" alt="Priya" class="gallery__img" onerror="this.style.display='none'" />
+            <div class="gallery__placeholder"><span>&#10047;</span><p>photo1.jpeg</p></div>
+            <div class="gallery__overlay"><span class="gallery__overlay-text">&#10047;</span></div>
+          </div>
+        </div>
+        <div class="gallery__item reveal-up" style="--delay: 0.45s">
+          <div class="gallery__photo-wrap">
+            <img src="photos/hero.jpeg" alt="Priya" class="gallery__img" onerror="this.style.display='none'" />
+            <div class="gallery__placeholder"><span>&#10081;</span><p>hero.jpeg</p></div>
+            <div class="gallery__overlay"><span class="gallery__overlay-text">&#10081;</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Message Section -->
+    <section class="message" id="message">
+      <div class="message__container">
+        <div class="message__label reveal-up">For you</div>
+        <div class="message__card reveal-up">
+          <div class="message__card-glow"></div>
+          <div class="message__icon">&#128156;</div>
+          <blockquote class="message__text">
+            &ldquo;You don&rsquo;t need to try to be beautiful &mdash;<br/>
+            you simply <em>are</em>. Slim, warm, effortlessly cute.<br/>
+            You&rsquo;re the kind of person the world is luckier<br/>
+            for having in it. Don&rsquo;t ever change.&rdquo;
+          </blockquote>
+          <div class="message__from">&mdash; written just for you &#10022;</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__logo">&#10055; viruss</div>
+        <p class="footer__text">Priya Singh &middot; always perfect &middot; always you</p>
+        <div class="footer__line"></div>
+        <p class="footer__copy">Made with &#128156; &mdash; just for you</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
